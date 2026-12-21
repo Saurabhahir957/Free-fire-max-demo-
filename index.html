@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>FREE FIRE MAX DEMO</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:white;font-family:Arial;overflow:hidden}
+#hud{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;pointer-events:none}
+#diamonds{background:#172b36;padding:12px;border:1px solid #e7bd43;border-radius:12px;color:#ffd84a;font-weight:bold}
+#controls{position:absolute;bottom:25px;left:0;right:0;display:flex;justify-content:space-around;align-items:center}
+button{background:#172b36;color:white;border:1px solid #e7bd43;border-radius:50%;width:75px;height:75px;font-weight:bold}
+#move{display:flex;gap:8px}
+#move button{width:58px;height:58px}
+#info{position:absolute;top:65px;left:12px;font-size:13px}
+</style>
+</head>
+<body>
+<div id="hud"><b>FREE FIRE MAX DEMO</b><div id="diamonds">💎 1,000,000</div></div>
+<div id="info">OFFLINE TRAINING · BOTS: 3</div>
+<div id="controls">
+<div id="move">
+<button id="left">◀</button><button id="forward">▲</button><button id="back">▼</button><button id="right">▶</button>
+</div>
+<button id="fire">FIRE</button>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
